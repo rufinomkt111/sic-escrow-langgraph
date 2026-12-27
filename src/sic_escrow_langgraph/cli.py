@@ -28,3 +28,7 @@ def main(argv: list[str] | None = None) -> int:
         "max_task_usdc": cfg.max_task_usdc,
     }, sort_keys=True))
     return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
