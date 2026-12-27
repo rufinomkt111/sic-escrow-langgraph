@@ -25,3 +25,4 @@ packages = ["src/sic_escrow_langgraph"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["src"]
